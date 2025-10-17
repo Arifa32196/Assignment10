@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "zentro-5ea3d",
+    "prod": "zentro-5ea3d"
+  },
+  "targets": {},
+  "etags": {}
+}

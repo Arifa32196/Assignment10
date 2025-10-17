@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zentro</title>
+</head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Asset&family=Butterfly+Kids&family=Caveat+Brush&family=DynaPuff:wght@400..700&family=Funnel+Sans:wght@300..800&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Imperial+Script&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Script&family=Lekton:ital,wght@0,400;0,700;1,400&family=Lexend+Deca:wght@100..900&family=MedievalSharp&family=Metal+Mania&family=Monsieur+La+Doulaise&family=Orbitron:wght@400..900&family=Outfit:wght@600&family=Pinyon+Script&family=Quintessential&family=Road+Rage&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Bubbles&family=Tektur:wght@400..900&family=Tiro+Bangla:ital@0;1&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+</style>
+<style>
+    .btn1{
+        color: #FFFFFF;
+        border: 2px solid  #78C841;
+        border-radius: 12px;
+        height: 50px;
+        width: auto;
+        font-size: 20px;
+        margin-right: 50px;
+        background-color: #78C841;
+    }
+    .navbar{
+        background-color: #393E46;
+        height:auto;
+    }
+    .container-fluid .navbar-brand{
+        color: #FFFFFF;
+        font-family: serif;
+        font-size: 30px;
+        font-style: italic;
+    }
+
+    .nav-link   {
+        color: #F1EFEC;
+        font-weight: 500;
+        font-size: 20px;
+    }
+    
+    .navbar2{
+        background-color: #334443;
+    }
+    .navbar-brand2 {
+        text-decoration: none;
+        font-size: 30px;
+        font-family: "Poppins",sans-serif;
+        color: #2C3930;
+    }
+    .btn{
+background-color: #78C841;
+font-size: 40px;
+    }
+    .form-control {
+        width: 100%;
+        max-width: 350px;
+        border:2px solid #6a6e6e;
+        font-size: 20px;
+    }
+    .carousel-item {
+      height: 500px;
+    }
+    @media (max-width: 768px){
+         .carousel-item h5{
+      font-size: 100px;
+      font-family: monospace;
+      font-weight: 500;
+    }
+    .carousel-item p{
+      font-size: 50px;
+      font-family: "funnel sapce",sans-serif;
+    }
+  }
+    .flex-container{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content:center;
+      gap: 30px;
+    }
+    .last-container {
+        display: flex;
+        flex-wrap: wrap;
+      justify-content:center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .heading{
+      font-size: 30px;
+      display: flex;
+      margin: 50px 50px 50px 100px;
+      justify-content: flex-start;
+  font-family: "Google Sans Code", monospace;
+    }
+    .card-buton{
+      font-size: 25px;
+      font-weight: 300;
+          color: #FFFFFF;
+       background-color: #78C841;
+      border: 2px solid#78C841;
+      font-family: "poppins",sans-serif;
+      width: 100%;
+    }
+    .card-buton:hover{
+      color: #393E46;
+          background-color: #F1EFEC;
+      border: 2px solid #6a6e6e;
+    }
+    .card-title{
+      margin-left: 30px;
+      font-size: 30px;
+      color: #393E46;
+      font-family: "funnel Sans",serif;
+    }
+    .card-text{
+      font-size: 14px;
+      font-weight: 700;
+      justify-content: center;
+      color: #6a6e6e;
+      font-family: "funnel Sans",sans-serif;
+    }
+    .lasthead{
+      display: flex;
+      justify-content: center;
+      margin-top:100px;
+      margin-bottom: 30px;
+      font-family: "Funnel Sans", sans-serif;
+      color: #000000;
+      font-size: 50px;
+      font-weight: 200;
+      font-style: oblique;
+    }
+    
+    .icon{
+      font-size: clamp(60px, 8vw, 90px);
+       margin: 40px 0px 0px 80px;
+    }
+  
+    .card-title1{
+      font-size: 25px;
+      margin-left: 20px;
+        color: #393E46;
+      font-family: "funnel Sans",serif;
+    }
+           footer {
+  line-height: 3;
+  color: #393E46;
+}
+footer a:hover {
+  color: #f8b400; /* highlight color */
+}
+.cardtitle{
+  color: #78C841;
+}
+</style>
+<body>
+    <!-- navbar -->
+
+<nav class="navbar navbar-expand-lg bg-body-">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">ZENTRO</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="products.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="blog.html">Blog</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+      <span class="navbar-text">
+       <button class="btn1">Login</button>
+      </span>
+    </div>
+  </div>
+</nav>
+
+<!-- search bar -->
+<nav class="navbar bg-body-secondary">
+  <div class="container-fluid">
+    <a class="navbar-brand2">Get Start your favourite shopping</a>
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search here" aria-label="Search"/>
+      <button class="btn btn-outline" type="submit">
+   <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </form>
+  </div>
+</nav>
+
+<!-- carousel -->
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://img.freepik.com/free-photo/composition-black-friday-shopping-cart-with-copy-space_23-2148667046.jpg?semt=ais_hybrid&w=740&q=80" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>UPTO 40% OFF</h5>
+        <p>Surprise your loved ones with elegance.</p>
+      </div>
+
+    </div>
+    <div class="carousel-item">
+      <img src="https://thumbs.dreamstime.com/b/online-shopping-cart-filled-products-digital-background-365103539.jpg" class="d-block w-100" alt="...">
+     <div class="carousel-caption d-none d-md-block">
+        <p>Your one-stop destination for style, tech, and lifestyle essentials.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://thumbs.dreamstime.com/b/online-shopping-payment-man-using-tablet-cart-icon-digital-marketing-banking-finance-dark-blue-background-172987675.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <p>Everything You Need. All at Zentro.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- cards -->
+ <h5 class="heading">Fashion And Accessories</h5>
+ <div class="flex-container d-flex ">
+  <div class="row g-3"></div>
+<div class="card col-md-4" style="width: 18rem;">
+  <img src="dress.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dresses</h5>
+    <p class="card-text">Step into effortless style with our stunning dress collection — perfect for every occasion.Zentro has your look covered.</p>
+   <button class="card-buton"> View Details</button>
+  </div>
+</div>
+<div class="card col-md-4" style="width: 18rem;">
+  <img src="bag.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Bags</h5>
+    <p class="card-text">Carry style and confidence wherever you go with our trendy bags.
+From totes to clutches, find the perfect match for your lifestyle</p>
+    <button class="card-buton">View Details</button>
+  </div>
+</div>
+<div class="card col-md-4" style="width: 18rem;">
+  <img src="shoes.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shoes</h5>
+    <p class="card-text">Walk your way to comfort and style with Zentro’s latest shoe collection.
+Designed for every step — from casual days to special nights.</p>
+    <button class="card-buton">View Details</button>
+  </div>
+  </div>
+  <div class="card col-md-4" style="width: 18rem;">
+  <img src="jewelry.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Jewelry</h5>
+    <p class="card-text">Add a touch of sparkle to every moment with Zentro’s exquisite jewelry pieces.
+Discover timeless designs that shine as bright as you do.</p>
+    <button class="card-buton">View Details</button>
+  </div>
+</div>
+</div>
+
+<div class="flex-container">
+  <div class="row mt-2">
+<h5 class="heading">Electronics and Gadgets</h5>
+ <div class="flex-container d-flex flex-wrap ">
+<div class="card " style="width: 18rem;">
+  <img src="smartwatc.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Smart Watches</h5>
+    <p class="card-text">Track your health, fitness, and daily activity while staying stylish. Smartwatches that combine technology with elegance.</p>
+   <button class="card-buton"> View Details</button>
+  </div>
+</div>
+<div class="card " style="width: 18rem;">
+  <img src="smart.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Accessories</h5>
+    <p class="card-text">Discover the latest smartphones and accessories designed for performance, style, and convenience. Stay connected with cutting-edge innovation.</p>
+   <button class="card-buton"> View Details</button>
+  </div>
+</div>
+<div class="card " style="width: 18rem;">
+  <img src="charge.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Charging</h5>
+    <p class="card-text">Keep your devices powered anywhere, anytime. Explore durable power banks, fast chargers, and cables made for your busy lifestyle.</p>
+   <button class="card-buton"> View Details</button>
+  </div>
+</div>
+<div class="card " style="width: 18rem;">
+  <img src="airbor.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"> Headphones</h5>
+    <p class="card-text">Experience immersive sound with high-quality headphones, earbuds, and speakers built for music lovers and gamers alike.</p>
+   <button class="card-buton"> View Details</button>
+  </div>
+</div>
+</div>
+</div>
+</div>
+
+ <h5 class="heading">Beauty & Personal Care</h5>
+ <div class="flex-container d-flex ">
+  <div class="row g-3"></div>
+<div class="card col-md-4" style="width: 18rem;">
+  <img src="skin.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Skincare</h5>
+    <p class="card-text">Nourish your skin with products that bring out your natural glow. From cleansers to serums, keep your skin fresh, healthy, and radiant.</p>
+   <button class="card-buton"> View Details</button>
+  </div>
+</div>
+<div class="card col-md-4" style="width: 18rem;">
+  <img src="make.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Makeup</h5>
+    <p class="card-text">Express your beauty with our premium makeup range. Bold, subtle, or glam — find every shade and style that defines you.</p>
+    <button class="card-buton">View Details</button>
+  </div>
+</div>
+<div class="card col-md-4" style="width: 18rem;">
+  <img src="hair.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Hair Care</h5>
+    <p class="card-text">Give your hair the care it deserves. Explore shampoos, conditioners, and styling products for every hair type and texture.</p>
+    <button class="card-buton">View Details</button>
+  </div>
+  </div>
+  <div class="card col-md-4" style="width: 18rem;">
+  <img src="frag.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Fragrances</h5>
+    <p class="card-text">Leave a lasting impression with scents that suit every mood and moment. Elegant, fresh, and unforgettable — just like you.</p>
+    <button class="card-buton">View Details</button>
+  </div>
+</div>
+</div>
+<!-- last -->
+<h1 class="lasthead">Why Choose Us</h1>
+<div class="last-container mt-30">
+
+<div class="card" style="width: 18rem;">
+<i class="fa-solid fa-truck-fast icon"></i>
+  <div class="card-body">
+   <h5 class="card-title1">Fast Delivery</h5>
+    <p class="card-text">We provide free & quick delivery all across Pakistan, ensuring your order reaches you within 2 to 3 working days.</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+<i class="fa-solid fa-user-secret icon"></i>
+  <div class="card-body">
+     <h5 class="card-title1">Customer Support
+</h5>
+    <p class="card-text">Our customer support is available—feel free to contact us via phone or email for prompt assistance.</p>
+  </div>
+</div>
+
+
+<div class="card" style="width: 18rem;">
+ <i class="fa-solid fa-people-arrows icon"></i>
+  <div class="card-body">
+     <h5 class="card-title1">Order Tracking</h5>
+    <p class="card-text">Track your order with a tracking ID to know exactly where your package is</p>
+  </div>
+</div>
+<div style="flex-basis:100%; height:0;"></div>
+<div class="card" style="width: 18rem;">
+<i class="fa-solid fa-handshake-angle icon"></i>
+  <div class="card-body">
+         <h5 class="card-title1">Cash on Delivery</h5>
+    <p class="card-text">We accept cash on delivery across all of Pakistan</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <i class="fa-solid fa-hand-holding-dollar icon"></i>
+  <div class="card-body">
+      <h5 class="card-title1">Easy on Return</h5>
+    <p class="card-text">Our 7-Days Refund Policy allows you to easily exchange or return your item.</p>
+  </div>
+</div>
+</div>
+
+
+<!-- Thanking Section on Home Page -->
+<div class="container my-5 py-5 bg-light rounded-4 shadow-sm text-center">
+  <h2 class=" cardtitle fw-bold mb-3">Thank You for Visiting Zentro</h2>
+  <p class="fs-5 text-secondary mb-2">
+    We truly appreciate your time and interest in exploring the
+    <span class="fw-semibold text-dark">Zentro Blog & Products</span>.
+  </p>
+  <p class="fs-5 text-secondary mb-0">
+    Your visit inspires us to keep sharing ideas, trends, and stories
+    that bring value to your everyday life.
+  </p>
+</div>
+ 
+<!-- Footer Start -->
+<footer class="bg-dark text-light pt-5 pb-4 mt-5">
+  <div class="container">
+    <div class="row">
+     
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="fw-bold mb-3">About Zentro</h5>
+        <p class="small">
+          Zentro brings together fashion, technology, and lifestyle — 
+          offering high-quality products with a modern touch.
+        </p>
+      </div>
+
+      
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="fw-bold mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+          <li><a href="products.html" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+     
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="fw-bold mb-3">Customer Care</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">FAQs</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Shipping & Returns</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Privacy Policy</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="fw-bold mb-3">Follow Us</h5>
+        <a href="#" class="text-light me-3"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="text-light me-3"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="text-light me-3"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="text-light"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<div class="bg-secondary text-center text-light py-4">
+  <small>© 2025 Zentro. All rights reserved. | Designed by Arifa Batool</small>
+</div>
+<!-- Footer End -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

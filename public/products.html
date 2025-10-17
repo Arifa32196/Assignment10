@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Asset&family=Butterfly+Kids&family=Caveat+Brush&family=Chango&family=DynaPuff:wght@400..700&family=Funnel+Sans:wght@300..800&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Imperial+Script&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Script&family=Lekton:ital,wght@0,400;0,700;1,400&family=Lexend+Deca:wght@100..900&family=MedievalSharp&family=Metal+Mania&family=Monsieur+La+Doulaise&family=Orbitron:wght@400..900&family=Outfit:wght@600&family=Pinyon+Script&family=Quintessential&family=Road+Rage&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Bubbles&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Tektur:wght@400..900&family=Tiro+Bangla:ital@0;1&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=UnifrakturMaguntia&display=swap');
+  </style>
+</head>
+
+<body>
+  <style>
+    .btn1 {
+      color: #FFFFFF;
+      border: 2px solid #78C841;
+      border-radius: 12px;
+      height: 50px;
+      width: 100px;
+      font-size: 20px;
+      margin-right: 50px;
+      background-color: #78C841;
+    }
+
+    .navbar {
+      background-color: #393E46;
+      height: 80px;
+    }
+
+    .container-fluid .navbar-brand {
+      color: #FFFFFF;
+      font-family: serif;
+      font-size: 30px;
+      font-style: italic;
+    }
+
+    .nav-link {
+      color: #F1EFEC;
+      font-weight: 500;
+      font-size: 20px;
+    }
+
+    .card-body img {
+      margin: 0px;
+      height: 600px;
+      width: 100%;
+    }
+
+    .card-title {
+      font-size: 40px;
+      font-family: "Funnel Sans", sans-serif;
+      color: #393E46;
+      text-align: center;
+      font-weight: 200;
+      background-color: #78C841;
+    }
+
+    .card-group {
+      display: flex;
+      gap: 10px;
+      border: none;
+      margin: 30px 30px 30px 30px;
+    }
+
+    .card-group:hover {
+      transition: all ease 0.5s;
+    }
+
+    .card-group-text {
+      font-size: 40px;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      margin-bottom: 50px;
+    }
+
+    .card-body .card-title1 {
+      font-size: 20px;
+      font-family: "Funnel Sans", sans-serif;
+      font-weight: 400;
+      color: #000000;
+    }
+
+    .card-body .card-text {
+      color: orange;
+      font-weight: 700;
+    }
+
+    footer {
+      line-height: 3;
+      color: #393E46;
+      margin-top: 100px;
+    }
+
+    footer a:hover {
+      color: #78C841;
+    }
+  </style>
+  <!-- navbar-->
+
+  <nav class="navbar navbar-expand-lg bg-body-">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">ZENTRO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">Blog</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Products</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Men
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">FootWear</a></li>
+              <li><a class="dropdown-item" href="#">Watches</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Women
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Sandals</a></li>
+              <li><a class="dropdown-item" href="#">Dresses</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <span class="navbar-text">
+        <button class="btn1">Login</button>
+      </span>
+    </div>
+  </nav>
+  <!-- products -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-body">
+        <img src="banner.jpg" alt="">
+        <h5 class="card-title">Limited Offer For the First Purchaser of our products</h5>
+      </div>
+    </div>
+  </div>
+  <!-- Our latest  -->
+  <h1 class="card-group-text">Our Latest Collection</h1>
+  <div class="card-group">
+    <div class="card">
+      <img src="dress2.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Women Light Colored Stiched Suit</h5>
+        <p class="card-text">Rs.3999</p>
+
+      </div>
+    </div>
+    <div class="card">
+      <img src="dress1.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Women Lawn Suit With Chiffon dupatta </h5>
+        <p class="card-text">Rs.2999</p>
+
+      </div>
+    </div>
+    <div class="card">
+      <img src="dress3.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Golden Dial Brown Belt Watch for Men</h5>
+        <p class="card-text">Rs.12,999</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="dress5.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Women Printed 3pc Unstiched Suit</h5>
+        <p class="card-text">Rs.5999</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="dress10.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Small Girls Yelow Frog </h5>
+        <p class="card-text">Rs.899</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-group">
+    <div class="card">
+      <img src="dress8.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Men Hoodie For Winters</h5>
+        <p class="card-text">Rs.2899</p>
+
+      </div>
+    </div>
+    <div class="card">
+      <img src="dress9.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Rolex Stylish Watch For Men </h5>
+        <p class="card-text">Rs.24,999</p>
+
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="dress4.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Men Printed T-shirt </h5>
+        <p class="card-text">Rs.1999</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="dress6.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Women Printed kurta with plain Shalwar </h5>
+        <p class="card-text">Rs.4899</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="dress7.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Women/MenT-shirt</h5>
+        <p class="card-text">Rs.1899</p>
+      </div>
+    </div>
+  </div>
+  <div class="flex-container">
+    <h1 class="card-group-text">Our Most Wanted Fragrances</h1>
+    <div class="card-group">
+      <div class="card">
+        <img src="frag3.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Floral Street Perfumes </h5>
+          <p class="card-text">Rs.18,999</p>
+
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="frag4.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Maison Francis Kurkdijan Perfume</h5>
+          <p class="card-text">Rs.21,999</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="frag2.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Light Blue Delphimium Perfumes For Women </h5>
+          <p class="card-text">Rs.16,999</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="frag1.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Sun-Kissed Citrus 50ml PErfume For Men </h5>
+          <p class="card-text">Rs.11,999</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1 class="card-group-text">Zentro Collections</h1>
+  </div>
+  <div class="card-group">
+    <div class="card">
+      <img src="img9.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Premium Black Makeup Brush Set</h5>
+        <p class="card-text">Rs.3999</p>
+
+      </div>
+    </div>
+    <div class="card">
+      <img src="img10.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Elegant Black Pointed-Toe Heels</h5>
+        <p class="card-text">Rs.12,999</p>
+
+      </div>
+    </div>
+    <div class="card">
+      <img src="img8.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Silver Party Heels with Floral Bunch Design</h5>
+        <p class="card-text">Rs.7999</p>
+
+      </div>
+    </div>
+    <div class="card">
+      <img src="img11.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Luxury Red Lipstick with Golden Case</h5>
+        <p class="card-text">Rs.10,999</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img7.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Blue Canvas Shoes For Men And Women</h5>
+        <p class="card-text">Rs.2999</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img6.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1"> Shining Black Hand purse For Women</h5>
+        <p class="card-text">Rs.3399</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-group">
+    <div class="card">
+      <img src="img5.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Silver Hang Bag For Womens</h5>
+        <p class="card-text">Rs3599</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img3.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Light Coloured Lipstick For Girls</h5>
+        <p class="card-text">Rs.2299</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img2.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Colourful Trousers for Men and Women</h5>
+        <p class="card-text">Rs.4599</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img1.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Pearls Ring For Women Wear</h5>
+        <p class="card-text">Rs.7999</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img4.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">School Bag For Girls in Diiferent Colours </h5>
+        <p class="card-text">Rs.1599</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img12.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title1">Twin Ring Set – Diamond Stone with Plain Silver Band</h5>
+        <p class="card-text">Rs.9999</p>
+
+      </div>
+    </div>
+  </div>
+  <div class="flex-container">
+    <div class="card-group">
+      <div class="card">
+        <img src="img13.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Mini Red Toy Car” </h5>
+          <p class="card-text">Rs.1999</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="img14.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Satin Oil Conditioner Shampoing </h5>
+          <p class="card-text">Rs.8999</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img15.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Natural Herbal Oil for hair</h5>
+          <p class="card-text">Rs.2199</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="img16.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Double Layer Black Glass Water Bottle </h5>
+          <p class="card-text">Rs.6999</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="img17.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Insulated Red Steel Water Bottle </h5>
+          <p class="card-text">Rs.1999</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img22.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Luxury Pearl-Embedded Diamond Ring </h5>
+          <p class="card-text">Rs.31,999</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flex-container">
+    <div class="card-group">
+      <div class="card">
+        <img src="img18.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Premium Steel Spoon & Fork Set </h5>
+          <p class="card-text">Rs.18,999</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="img19.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Decorative Printed Bowl – Kitchen & Dining</h5>
+          <p class="card-text">Rs.18,999</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="frag4.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Maison Francis Kurkdijan Perfume</h5>
+          <p class="card-text">Rs.21,999</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="img20.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Bluetooth AirPods – White Edition(Wireless)</h5>
+          <p class="card-text">Rs.1399</p>
+
+        </div>
+      </div>
+      <div class="card">
+        <img src="img21.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Elegant Layered Golden Chain for Women</h5>
+          <p class="card-text">Rs.11,999</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img23.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title1">Elegant Minimal Silver Bracelet with Text Design </h5>
+          <p class="card-text">Rs.1999</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+  <!-- Footer Start -->
+  <footer class="bg-dark text-light pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-3 col-sm-6 mb-4">
+          <h5 class="fw-bold mb-3">About Zentro</h5>
+          <p class="small">
+            Zentro brings together fashion, technology, and lifestyle —
+            offering high-quality products with a modern touch.
+          </p>
+        </div>
+
+
+        <div class="col-md-3 col-sm-6 mb-4">
+          <h5 class="fw-bold mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+            <li><a href="products.html" class="text-light text-decoration-none">Products</a></li>
+            <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+
+
+        <div class="col-md-3 col-sm-6 mb-4">
+          <h5 class="fw-bold mb-3">Customer Care</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-light text-decoration-none">FAQs</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Shipping & Returns</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Privacy Policy</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Terms of Service</a></li>
+          </ul>
+        </div>
+
+
+        <div class="col-md-3 col-sm-6 mb-4">
+          <h5 class="fw-bold mb-3">Follow Us</h5>
+          <a href="#" class="text-light me-3"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="text-light me-3"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="text-light me-3"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="text-light"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+  <div class="bg-secondary text-center text-light py-4">
+    <small>© 2025 Zentro. All rights reserved. | Designed by Arifa Batool</small>
+  </div>
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
